@@ -13,10 +13,14 @@ CAP_CHARS = 280
 CRITERIA = ("umbrella_excuse", "funny_twist", "umbrella_voice", "umbrella_detail", "quotable")
 
 CANDIDATES = [
+    # review f51b1218: wind + broken ribs + taxi, the brief's own umbrella details, as a breakup
+    ("gust breakup",
+     "I didn't vanish—one gust bent my ribs, so I took the first taxi out of this relationship.",
+     (5, 5, 5, 5, 5)),
     # pass 2: ends on "panic buy" so the reversal is the last word; "downpour" keeps it rainy
     ("panic-buy cycle, tight",
      "You panic-bought me at 7-Eleven for $7.99, so every downpour I go back to be someone else's panic buy.",
-     (5, 5, 5, 5, 5)),
+     (5, 5, 5, 4, 5)),
     ("panic-buy cycle",
      "I'm not lost: you bought me in a panic for $7.99 at 7-Eleven, and every storm I go back to be someone else's panic.",
      (5, 5, 5, 4, 5)),
